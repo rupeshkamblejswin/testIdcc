@@ -1,2 +1,2 @@
 # testIdcc
-Writing new test cases
+Clone IDCC smoke Ui suite for learning purpose 
